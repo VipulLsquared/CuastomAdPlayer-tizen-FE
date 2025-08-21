@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body onload="init()">
+  <div id="demo"></div>
+  <div id="player" class="player">
+    <div id="videoContainer">
+      <video muted class="contentVideo hide" controls class="hide" id="mainContent" src=""></video>
+      <video muted class="contentVideo hide" controls id="adContent" src=""></video>
+      <div class="skip hide" id="skip">Skip Ad</div>
+      <div class="ad-overlay hide" id="ad-overlay"></div>
+      <div class="badge" id="badge">Loading Ads</div>
+    </div>
+    <div class="companion" id="companionAd"></div>
+    <div class="console" id="console"></div>
+  </div>
+
+  <script type="text/Javascript" src="js/adsManager.js"></script>
+  <script type="text/Javascript" src="js/player.js"></script>
+  <script type="text/Javascript" src="js/adLoader.js"></script>
+  <script type="text/Javascript" src="js/main.js"></script>
+</body>
+
+</html>
